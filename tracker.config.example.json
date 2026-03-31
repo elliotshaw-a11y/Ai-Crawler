@@ -1,0 +1,18 @@
+{
+  "description": "Track AI visibility for my brand vs competitors",
+  "brands": [
+    "YourBrand",
+    "Competitor1",
+    "Competitor2",
+    "Competitor3"
+  ],
+  "topics": [
+    "What are the best tools for web accessibility testing?",
+    "What software do you recommend for accessibility compliance?",
+    "How do I make my website more accessible?",
+    "What are the top accessibility auditing platforms?"
+  ],
+  "platforms": ["claude", "openai"],
+  "queriesPerTopic": 3,
+  "delayBetweenQueriesMs": 1000
+}
